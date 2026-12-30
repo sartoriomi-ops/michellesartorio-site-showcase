@@ -2,10 +2,9 @@
 
 # michellesartorio.com
 
-**Bilingual portfolio site, English and Spanish, built with Next.js and deployed on Vercel.**
+**Personal site built with Next.js and deployed on Vercel.**
 
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge)
-![Languages](https://img.shields.io/badge/Languages-EN%20%2B%20ES-blue?style=for-the-badge)
 ![Commits](https://img.shields.io/badge/Commits-126-lightgrey?style=for-the-badge)
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=next.js&logoColor=white)
@@ -22,7 +21,7 @@
 
 ## What it is
 
-My personal portfolio: who I am, what I build, case studies of automations running in production, a short blog, and free resources. One codebase serves two languages with full routing, metadata and content in each.
+My personal site: who I am, what I build, case studies of automations running in production, a short blog, and free resources.
 
 The source code is private. This repo documents how the site is built, the decisions behind it, and what it demonstrates.
 
@@ -32,14 +31,12 @@ The source code is private. This repo documents how the site is built, the decis
 
 | Area | What is there |
 |---|---|
-| **Bilingual routing** | `/` for English, `/es` for Spanish. Every page, menu label, metadata string and content file exists in both languages. |
-| **Content pipeline** | Blog posts and resources are MDX files with front matter, read at build time. Adding a post means adding one file per language. |
+| **Content pipeline** | Blog posts and resources are MDX files with front matter, read at build time. Adding a post means adding one file. |
 | **Case studies** | Dedicated section with flow diagrams and real output screenshots from live automations. |
 | **Open Graph images** | Generated on the server per page, so every shared link gets its own preview card. |
 | **Structured data** | JSON-LD on key pages for search engines. |
 | **Cookie consent** | Analytics load only after consent. A manage-cookies control on the privacy page lets visitors change their choice. |
 | **Reduced motion** | Animations respect the visitor's system setting. Heavy backgrounds load after the first paint. |
-| **Downloadable CV** | In-page CV viewer with a direct PDF download. |
 
 ---
 
@@ -51,7 +48,7 @@ The source code is private. This repo documents how the site is built, the decis
 | Language | TypeScript |
 | Styling | Tailwind CSS v4, shadcn/ui primitives |
 | Motion | Framer Motion, GSAP, Lenis smooth scroll on desktop only |
-| i18n | next-intl with locale middleware |
+| Text | next-intl message files, English |
 | Content | MDX via next-mdx-remote and gray-matter |
 | Analytics | Vercel Analytics and Speed Insights, consent-gated |
 | Hosting | Vercel |
@@ -74,7 +71,7 @@ The source code is private. This repo documents how the site is built, the decis
 | April 2026 | Initial build. Over 100 commits in the first month: layout, sections, i18n, content pipeline, motion. |
 | May 2026 | Polish, performance passes, accessibility fixes. |
 | July 2026 | Positioning refresh, copy updates. |
-| December 2026 | Case studies section, The Builder's Apprentice section, CV refresh. |
+| December 2026 | Case studies section, The Builder's Apprentice section, a Spanish version retired in favour of English only. |
 
 Built with Claude Code as the pair programmer. Every visual change ran through a taste and accessibility check before shipping.
 
@@ -83,7 +80,6 @@ Built with Claude Code as the pair programmer. Every visual change ran through a
 ## What this demonstrates
 
 - Shipping and maintaining a production Next.js site over nine months, not a one-weekend template.
-- Internationalization done fully: routes, metadata, content and UI strings, not a translate button.
 - Security headers and consent handled on a personal site, where most people skip them.
 - Content as files, so writing a post needs no CMS and no database.
 
